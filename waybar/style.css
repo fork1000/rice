@@ -1,0 +1,5 @@
+* { font-family: monospace; font-size: 13px; }
+window#waybar { background: rgba(30, 30, 46, 0.65); color: #cdd6f4; }
+#workspaces button { padding: 0 6px; color: #cdd6f4; }
+#workspaces button.focused { background: #585b70; }
+#clock, #battery { padding: 0 10px; }
