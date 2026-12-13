@@ -36,3 +36,4 @@ animation_duration_ms 75
 layer_effects "launcher" {
     blur enable
 }
+for_window [app_id="foot"] blur enable
