@@ -18,9 +18,7 @@ bindsym $mod+Shift+4 move container to workspace number 4
 bindsym $mod+Shift+5 move container to workspace number 5
 bindsym $mod+Shift+6 move container to workspace number 6
 bindsym $mod+Shift+7 move container to workspace number 7
-output * bg ~/w.jpg fill
 
-# Waybar (replaces default swaybar)
 bar {
     swaybar_command waybar
 }
@@ -37,3 +35,6 @@ layer_effects "launcher" {
     blur enable
 }
 for_window [app_id="foot"] blur enable
+for_window [app_id="firefox"] blur enable
+exec export FUZZ_WALL_DIR=$HOME/wallpapers
+bindsym $mod+w exec fuzz-wall
