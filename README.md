@@ -5,5 +5,5 @@ curl -fsSL https://raw.githubusercontent.com/fork1000/rice/main/apply-rice.sh | 
 sudo pacman -S waybar fuzzel foot kitty git curl tmux vim
 ```
 ```bash
-yay -S swayfx spleen-font
+yay -S swayfx spleen-font fuzz-wall
 ```
